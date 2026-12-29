@@ -33,6 +33,7 @@ body {
 
 /* Genre and Filter Bar Styles */
 .filter-bar {
+  flex-wrap: wrap;
   display: flex;
   justify-content: right;
 }
@@ -248,4 +249,19 @@ input:checked + .slider:before {
 
 input:checked + .slider {
   background-color: #FFA100;
+}
+
+.message {
+  text-align: center;
+  margin: 25px 0;
+}
+
+nav a.active {
+  background-color: #FFA100;
+}
+
+:focus-visible,
+.switch input:focus-visible + .slider {
+  outline: 3px solid #FFA100;
+  outline-offset: 3px;
 }
