@@ -6,7 +6,7 @@ Moviedux began as a course project. It has since moved from Create React App to 
 
 ## Run it
 
-You need Node.js 22.13 or later.
+You need Node.js 22.22.2 or later in the 22 line, 24.15 or later in the 24 line, or 26 and up.
 
 ```sh
 npm install
@@ -30,3 +30,7 @@ npm run dev
 | `src/components` | Display and user input |
 
 The catalogue is sample data in `public/movies.json`. Genres in the filter come from that file.
+
+## How AI was used
+
+The 2025 version followed a course. The December 2026 modernization (Vite, persistence, sorting, accessibility and tests) was written with Claude.
